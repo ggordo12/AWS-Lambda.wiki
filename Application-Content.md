@@ -36,6 +36,6 @@ The application is composed of different objects which together allow the correc
     
     - **Managers:** Folder that contains the different  database files for each entity. For example, the dbCustomerManager has the operations to manage customer data.
 
-* **[CloudFormation template](https://github.com/ggordo12/tfm-aws/blob/master/template.yaml):** Contains the configuration of all the components mentioned, which will be created and configured in AWS.
+* **[CloudFormation template](https://github.com/ggordo12/AWS-Lambda/blob/master/template.yaml):** Contains the configuration of all the components mentioned, which will be created and configured in AWS.
 
-* **[SAM Configuration](https://github.com/ggordo12/tfm-aws/blob/master/samconfig.toml):** Uploads the CloudFormation template into AWS using the open source framework SAM (Serverless Application Model).
+* **[SAM Configuration](https://github.com/ggordo12/AWS-Lambda/blob/master/samconfig.toml):** Uploads the CloudFormation template into AWS using the open source framework SAM (Serverless Application Model).
